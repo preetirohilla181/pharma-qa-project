@@ -1,0 +1,109 @@
+deviation_id,batch_id,product_code,deviation_date,deviation_type,severity,description,root_cause,assigned_to,capa_status,closure_date
+DEV0001,BCH0034,CAP-001,2023-01-22,Process Deviation,Minor,Batch mixing time exceeded by 18 minutes during granulation step.,Equipment wear and tear,OP019,Closed,2023-02-10
+DEV0002,BCH0160,SYR-001,2023-01-29,Raw Material Issue,Critical,Active pharmaceutical ingredient lot RM7819 showed moisture above specification.,Incorrect weighing procedure,OP019,In Progress,
+DEV0003,BCH0121,SYR-001,2023-02-13,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ002.,Documentation error during batch record review,OP004,Closed,2023-03-11
+DEV0004,BCH0008,CAP-001,2023-02-20,Documentation Error,Minor,Batch manufacturing record page 13 found incomplete post-review.,Equipment wear and tear,OP003,Closed,2023-03-10
+DEV0005,BCH0063,CAP-001,2023-02-22,Process Deviation,Major,Batch mixing time exceeded by 5 minutes during granulation step.,Documentation error during batch record review,OP018,Closed,2023-03-07
+DEV0006,BCH0143,TAB-002,2023-02-24,Environmental Excursion,Minor,"Temperature in manufacturing area rose to 27.0°C, exceeding 25°C limit.",Temperature excursion in storage area,OP016,In Progress,
+DEV0007,BCH0228,CAP-001,2023-02-26,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Documentation error during batch record review,OP016,In Progress,
+DEV0008,BCH0229,INJ-001,2023-03-14,Human Error,Major,Analyst recorded incorrect volume during in-process sampling.,Operator did not follow SOP,OP009,In Progress,
+DEV0009,BCH0066,TAB-001,2023-03-21,Documentation Error,Minor,Batch manufacturing record page 17 found incomplete post-review.,HVAC system failure,OP019,In Progress,
+DEV0010,BCH0011,CAP-001,2023-03-30,Raw Material Issue,Minor,Active pharmaceutical ingredient lot RM6902 showed moisture above specification.,Raw material out-of-spec,OP020,Open,
+DEV0011,BCH0186,INJ-001,2023-03-31,Documentation Error,Minor,Batch manufacturing record page 14 found incomplete post-review.,Temperature excursion in storage area,OP010,Open,
+DEV0012,BCH0052,SYR-001,2023-03-25,Raw Material Issue,Critical,Active pharmaceutical ingredient lot RM9248 showed moisture above specification.,Operator did not follow SOP,OP011,Closed,2023-04-24
+DEV0013,BCH0209,CAP-001,2023-04-08,Environmental Excursion,Minor,"Temperature in manufacturing area rose to 31.1°C, exceeding 25°C limit.",Operator did not follow SOP,OP002,Closed,2023-04-28
+DEV0014,BCH0089,CAP-001,2023-04-07,Process Deviation,Minor,Batch mixing time exceeded by 21 minutes during granulation step.,Incorrect weighing procedure,OP006,Closed,2023-04-11
+DEV0015,BCH0069,INJ-001,2023-04-18,Environmental Excursion,Major,"Temperature in manufacturing area rose to 31.8°C, exceeding 25°C limit.",Temperature excursion in storage area,OP011,Open,
+DEV0016,BCH0265,CAP-002,2023-04-24,Equipment Failure,Critical,Coating pan motor failure observed mid-process on equipment EQ004.,HVAC system failure,OP005,Closed,2023-06-03
+DEV0017,BCH0051,CAP-002,2023-05-03,Process Deviation,Minor,Batch mixing time exceeded by 7 minutes during granulation step.,Documentation error during batch record review,OP002,Closed,2023-05-22
+DEV0018,BCH0095,TAB-002,2023-05-07,Process Deviation,Minor,Batch mixing time exceeded by 25 minutes during granulation step.,Cross-contamination from previous batch,OP010,Closed,2023-05-11
+DEV0019,BCH0141,INJ-001,2023-05-14,Environmental Excursion,Critical,"Temperature in manufacturing area rose to 28.7°C, exceeding 25°C limit.",Software glitch in automated system,OP020,Closed,2023-06-06
+DEV0020,BCH0290,TAB-002,2023-05-26,Environmental Excursion,Critical,"Temperature in manufacturing area rose to 27.7°C, exceeding 25°C limit.",Cross-contamination from previous batch,OP010,Closed,2023-06-17
+DEV0021,BCH0155,CAP-001,2023-05-30,Process Deviation,Minor,Batch mixing time exceeded by 29 minutes during granulation step.,Calibration drift in instrument,OP012,In Progress,
+DEV0022,BCH0194,SYR-001,2023-05-27,Raw Material Issue,Major,Active pharmaceutical ingredient lot RM1085 showed moisture above specification.,Incorrect weighing procedure,OP008,Closed,2023-06-06
+DEV0023,BCH0190,CAP-002,2023-06-22,Documentation Error,Minor,Batch manufacturing record page 19 found incomplete post-review.,HVAC system failure,OP012,Closed,2023-07-11
+DEV0024,BCH0150,TAB-002,2023-06-28,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Incorrect weighing procedure,OP017,Open,
+DEV0025,BCH0154,INJ-001,2023-07-29,Raw Material Issue,Major,Active pharmaceutical ingredient lot RM2934 showed moisture above specification.,Temperature excursion in storage area,OP016,Open,
+DEV0026,BCH0119,INJ-001,2023-07-28,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ007.,Equipment wear and tear,OP002,Closed,2023-08-03
+DEV0027,BCH0224,SYR-001,2023-08-05,Environmental Excursion,Minor,"Temperature in manufacturing area rose to 26.9°C, exceeding 25°C limit.",Equipment wear and tear,OP010,In Progress,
+DEV0028,BCH0086,CAP-001,2023-08-05,Documentation Error,Minor,Batch manufacturing record page 19 found incomplete post-review.,Temperature excursion in storage area,OP011,Closed,2023-08-10
+DEV0029,BCH0126,CAP-001,2023-09-15,Raw Material Issue,Minor,Active pharmaceutical ingredient lot RM8259 showed moisture above specification.,Operator did not follow SOP,OP006,In Progress,
+DEV0030,BCH0053,CAP-001,2023-09-25,Raw Material Issue,Critical,Active pharmaceutical ingredient lot RM1305 showed moisture above specification.,Cross-contamination from previous batch,OP006,Closed,2023-10-21
+DEV0031,BCH0077,SYR-001,2023-10-06,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ010.,Calibration drift in instrument,OP011,Open,
+DEV0032,BCH0061,TAB-002,2023-10-07,Environmental Excursion,Critical,"Temperature in manufacturing area rose to 27.5°C, exceeding 25°C limit.",Equipment wear and tear,OP014,Closed,2023-11-08
+DEV0033,BCH0140,TAB-002,2023-10-08,Environmental Excursion,Major,"Temperature in manufacturing area rose to 26.9°C, exceeding 25°C limit.",Documentation error during batch record review,OP004,In Progress,
+DEV0034,BCH0129,CAP-001,2023-10-17,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ009.,Calibration drift in instrument,OP011,In Progress,
+DEV0035,BCH0058,INJ-001,2023-11-07,Process Deviation,Major,Batch mixing time exceeded by 22 minutes during granulation step.,Operator did not follow SOP,OP017,In Progress,
+DEV0036,BCH0148,CAP-002,2023-11-11,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ009.,Software glitch in automated system,OP010,Closed,2023-12-05
+DEV0037,BCH0118,TAB-001,2023-11-23,Process Deviation,Minor,Batch mixing time exceeded by 13 minutes during granulation step.,Cross-contamination from previous batch,OP010,In Progress,
+DEV0038,BCH0078,INJ-001,2023-11-19,Documentation Error,Minor,Batch manufacturing record page 14 found incomplete post-review.,HVAC system failure,OP020,In Progress,
+DEV0039,BCH0064,TAB-001,2023-12-13,Documentation Error,Minor,Batch manufacturing record page 1 found incomplete post-review.,Software glitch in automated system,OP016,In Progress,
+DEV0040,BCH0107,CAP-002,2023-12-17,Process Deviation,Minor,Batch mixing time exceeded by 29 minutes during granulation step.,Calibration drift in instrument,OP015,Closed,2024-01-04
+DEV0041,BCH0238,CAP-002,2023-12-19,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Temperature excursion in storage area,OP001,In Progress,
+DEV0042,BCH0176,CAP-002,2023-12-20,Process Deviation,Minor,Batch mixing time exceeded by 24 minutes during granulation step.,Temperature excursion in storage area,OP012,Open,
+DEV0043,BCH0256,TAB-001,2023-12-23,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Cross-contamination from previous batch,OP016,Open,
+DEV0044,BCH0268,TAB-002,2023-12-26,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ002.,Equipment wear and tear,OP007,Open,
+DEV0045,BCH0243,CAP-002,2024-01-02,Documentation Error,Minor,Batch manufacturing record page 11 found incomplete post-review.,Documentation error during batch record review,OP014,Closed,2024-01-19
+DEV0046,BCH0227,TAB-001,2024-01-09,Documentation Error,Minor,Batch manufacturing record page 2 found incomplete post-review.,Equipment wear and tear,OP014,In Progress,
+DEV0047,BCH0139,TAB-002,2024-01-06,Human Error,Major,Analyst recorded incorrect volume during in-process sampling.,HVAC system failure,OP007,Closed,2024-01-13
+DEV0048,BCH0028,TAB-001,2024-01-08,Environmental Excursion,Critical,"Temperature in manufacturing area rose to 29.6°C, exceeding 25°C limit.",HVAC system failure,OP004,Open,
+DEV0049,BCH0179,SYR-001,2024-01-29,Process Deviation,Minor,Batch mixing time exceeded by 23 minutes during granulation step.,Documentation error during batch record review,OP011,Closed,2024-02-15
+DEV0050,BCH0198,TAB-002,2024-02-04,Human Error,Critical,Analyst recorded incorrect volume during in-process sampling.,Documentation error during batch record review,OP004,Open,
+DEV0051,BCH0163,CAP-001,2024-02-23,Documentation Error,Minor,Batch manufacturing record page 1 found incomplete post-review.,Software glitch in automated system,OP003,In Progress,
+DEV0052,BCH0146,SYR-001,2024-03-08,Raw Material Issue,Major,Active pharmaceutical ingredient lot RM3255 showed moisture above specification.,Calibration drift in instrument,OP005,In Progress,
+DEV0053,BCH0252,CAP-002,2024-03-10,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Incorrect weighing procedure,OP010,In Progress,
+DEV0054,BCH0105,CAP-002,2024-03-07,Process Deviation,Minor,Batch mixing time exceeded by 21 minutes during granulation step.,HVAC system failure,OP007,Open,
+DEV0055,BCH0003,SYR-001,2024-03-15,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ010.,Incorrect weighing procedure,OP006,Closed,2024-03-28
+DEV0056,BCH0006,INJ-001,2024-03-08,Process Deviation,Minor,Batch mixing time exceeded by 19 minutes during granulation step.,Documentation error during batch record review,OP007,Closed,2024-03-18
+DEV0057,BCH0255,INJ-001,2024-03-10,Process Deviation,Critical,Batch mixing time exceeded by 14 minutes during granulation step.,Calibration drift in instrument,OP007,Closed,2024-04-02
+DEV0058,BCH0134,CAP-001,2024-03-15,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ004.,Equipment wear and tear,OP004,Closed,2024-04-01
+DEV0059,BCH0239,CAP-001,2024-03-14,Documentation Error,Major,Batch manufacturing record page 12 found incomplete post-review.,Raw material out-of-spec,OP017,In Progress,
+DEV0060,BCH0065,INJ-001,2024-03-30,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ007.,Documentation error during batch record review,OP008,Closed,2024-04-08
+DEV0061,BCH0274,CAP-002,2024-04-07,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ009.,Operator did not follow SOP,OP016,Closed,2024-04-22
+DEV0062,BCH0091,TAB-001,2024-04-16,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Temperature excursion in storage area,OP016,In Progress,
+DEV0063,BCH0161,TAB-002,2024-04-29,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ007.,Equipment wear and tear,OP018,In Progress,
+DEV0064,BCH0181,CAP-001,2024-05-04,Process Deviation,Major,Batch mixing time exceeded by 6 minutes during granulation step.,Temperature excursion in storage area,OP015,In Progress,
+DEV0065,BCH0049,SYR-001,2024-05-09,Human Error,Major,Analyst recorded incorrect volume during in-process sampling.,Operator did not follow SOP,OP010,Open,
+DEV0066,BCH0122,TAB-001,2024-06-05,Process Deviation,Major,Batch mixing time exceeded by 26 minutes during granulation step.,Software glitch in automated system,OP005,In Progress,
+DEV0067,BCH0130,TAB-001,2024-06-18,Environmental Excursion,Major,"Temperature in manufacturing area rose to 30.5°C, exceeding 25°C limit.",Cross-contamination from previous batch,OP005,Closed,2024-07-07
+DEV0068,BCH0280,CAP-002,2024-06-27,Documentation Error,Minor,Batch manufacturing record page 11 found incomplete post-review.,Operator did not follow SOP,OP011,In Progress,
+DEV0069,BCH0048,INJ-001,2024-07-11,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ001.,HVAC system failure,OP014,In Progress,
+DEV0070,BCH0276,SYR-001,2024-07-21,Raw Material Issue,Critical,Active pharmaceutical ingredient lot RM7404 showed moisture above specification.,HVAC system failure,OP013,Closed,2024-08-13
+DEV0071,BCH0131,CAP-002,2024-07-23,Human Error,Major,Analyst recorded incorrect volume during in-process sampling.,Raw material out-of-spec,OP002,In Progress,
+DEV0072,BCH0271,CAP-002,2024-08-06,Equipment Failure,Critical,Coating pan motor failure observed mid-process on equipment EQ005.,Calibration drift in instrument,OP012,In Progress,
+DEV0073,BCH0156,INJ-001,2024-08-06,Human Error,Major,Analyst recorded incorrect volume during in-process sampling.,Raw material out-of-spec,OP007,Open,
+DEV0074,BCH0085,SYR-001,2024-08-07,Documentation Error,Minor,Batch manufacturing record page 9 found incomplete post-review.,HVAC system failure,OP001,Closed,2024-08-19
+DEV0075,BCH0079,CAP-002,2024-08-20,Environmental Excursion,Minor,"Temperature in manufacturing area rose to 30.4°C, exceeding 25°C limit.",Incorrect weighing procedure,OP010,In Progress,
+DEV0076,BCH0204,TAB-001,2024-08-18,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ007.,Operator did not follow SOP,OP013,Closed,2024-09-03
+DEV0077,BCH0019,CAP-001,2024-08-25,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ004.,Operator did not follow SOP,OP012,Closed,2024-09-03
+DEV0078,BCH0242,TAB-001,2024-08-28,Process Deviation,Minor,Batch mixing time exceeded by 10 minutes during granulation step.,Calibration drift in instrument,OP003,In Progress,
+DEV0079,BCH0096,SYR-001,2024-09-07,Human Error,Minor,Analyst recorded incorrect volume during in-process sampling.,Temperature excursion in storage area,OP016,Open,
+DEV0080,BCH0138,SYR-001,2024-09-10,Documentation Error,Major,Batch manufacturing record page 20 found incomplete post-review.,Operator did not follow SOP,OP006,Open,
+DEV0081,BCH0158,TAB-001,2024-09-06,Raw Material Issue,Minor,Active pharmaceutical ingredient lot RM3514 showed moisture above specification.,Incorrect weighing procedure,OP006,Open,
+DEV0082,BCH0244,CAP-001,2024-09-09,Process Deviation,Minor,Batch mixing time exceeded by 6 minutes during granulation step.,Equipment wear and tear,OP015,In Progress,
+DEV0083,BCH0004,SYR-001,2024-09-14,Process Deviation,Critical,Batch mixing time exceeded by 16 minutes during granulation step.,Calibration drift in instrument,OP001,Closed,2024-10-13
+DEV0084,BCH0248,TAB-001,2024-09-16,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ003.,Cross-contamination from previous batch,OP004,In Progress,
+DEV0085,BCH0294,CAP-002,2024-09-20,Documentation Error,Major,Batch manufacturing record page 12 found incomplete post-review.,Incorrect weighing procedure,OP006,Closed,2024-10-09
+DEV0086,BCH0218,CAP-002,2024-09-28,Documentation Error,Major,Batch manufacturing record page 20 found incomplete post-review.,Incorrect weighing procedure,OP002,In Progress,
+DEV0087,BCH0264,TAB-002,2024-10-01,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ009.,Operator did not follow SOP,OP020,Closed,2024-10-07
+DEV0088,BCH0188,TAB-001,2024-09-26,Documentation Error,Minor,Batch manufacturing record page 3 found incomplete post-review.,Incorrect weighing procedure,OP001,In Progress,
+DEV0089,BCH0168,CAP-002,2024-10-02,Documentation Error,Minor,Batch manufacturing record page 8 found incomplete post-review.,Software glitch in automated system,OP003,In Progress,
+DEV0090,BCH0149,TAB-002,2024-10-05,Environmental Excursion,Minor,"Temperature in manufacturing area rose to 27.4°C, exceeding 25°C limit.",Raw material out-of-spec,OP009,Open,
+DEV0091,BCH0187,CAP-001,2024-10-09,Process Deviation,Minor,Batch mixing time exceeded by 29 minutes during granulation step.,HVAC system failure,OP007,Closed,2024-10-21
+DEV0092,BCH0251,TAB-002,2024-10-13,Documentation Error,Minor,Batch manufacturing record page 3 found incomplete post-review.,Temperature excursion in storage area,OP003,Closed,2024-10-28
+DEV0093,BCH0012,CAP-002,2024-10-14,Equipment Failure,Minor,Coating pan motor failure observed mid-process on equipment EQ009.,Cross-contamination from previous batch,OP003,Open,
+DEV0094,BCH0015,CAP-001,2024-10-19,Equipment Failure,Major,Coating pan motor failure observed mid-process on equipment EQ010.,Temperature excursion in storage area,OP003,Closed,2024-11-04
+DEV0095,BCH0113,TAB-002,2024-11-03,Human Error,Major,Analyst recorded incorrect volume during in-process sampling.,Documentation error during batch record review,OP014,In Progress,
+DEV0096,BCH0231,INJ-001,2024-11-11,Documentation Error,Major,Batch manufacturing record page 3 found incomplete post-review.,Incorrect weighing procedure,OP005,In Progress,
+DEV0097,BCH0109,SYR-001,2024-11-14,Equipment Failure,Critical,Coating pan motor failure observed mid-process on equipment EQ006.,Operator did not follow SOP,OP014,Closed,2024-12-24
+DEV0098,BCH0133,CAP-001,2024-11-16,Raw Material Issue,Major,Active pharmaceutical ingredient lot RM7032 showed moisture above specification.,Documentation error during batch record review,OP014,Closed,2024-12-16
+DEV0099,BCH0195,CAP-001,2024-11-18,Process Deviation,Minor,Batch mixing time exceeded by 27 minutes during granulation step.,Equipment wear and tear,OP008,Closed,2024-11-21
+DEV0100,BCH0208,TAB-002,2024-11-29,Process Deviation,Minor,Batch mixing time exceeded by 23 minutes during granulation step.,Raw material out-of-spec,OP014,In Progress,
+DEV0101,BCH0283,SYR-001,2024-12-01,Environmental Excursion,Minor,"Temperature in manufacturing area rose to 26.7°C, exceeding 25°C limit.",Equipment wear and tear,OP007,Closed,2024-12-17
+DEV0102,BCH0220,TAB-001,2024-12-05,Environmental Excursion,Critical,"Temperature in manufacturing area rose to 30.6°C, exceeding 25°C limit.",Documentation error during batch record review,OP010,Closed,2024-12-19
+DEV0103,BCH0093,INJ-001,2024-12-07,Environmental Excursion,Major,"Temperature in manufacturing area rose to 31.7°C, exceeding 25°C limit.",HVAC system failure,OP006,In Progress,
+DEV0104,BCH0151,CAP-002,2024-12-09,Documentation Error,Major,Batch manufacturing record page 6 found incomplete post-review.,Operator did not follow SOP,OP010,In Progress,
+DEV0105,BCH0032,INJ-001,2024-12-12,Process Deviation,Major,Batch mixing time exceeded by 12 minutes during granulation step.,Calibration drift in instrument,OP009,Open,
+DEV0106,BCH0120,TAB-001,2024-12-14,Raw Material Issue,Minor,Active pharmaceutical ingredient lot RM9520 showed moisture above specification.,Temperature excursion in storage area,OP016,Open,
+DEV0107,BCH0152,CAP-001,2024-12-29,Documentation Error,Minor,Batch manufacturing record page 12 found incomplete post-review.,Incorrect weighing procedure,OP004,Closed,2025-01-12
+DEV0108,BCH0235,SYR-001,2025-01-01,Documentation Error,Minor,Batch manufacturing record page 12 found incomplete post-review.,Temperature excursion in storage area,OP020,Open,

@@ -1,0 +1,216 @@
+// ============================================================
+// Pharma Batch Quality & Deviation Analysis
+// Phase 3: DAX Measures
+//
+// Paste each measure into Power BI via:
+//   Modeling tab > New Measure
+//
+// Organise into a dedicated "Measures" table:
+//   Modeling > New Table > Measures = ROW("x", 1)
+//   Then create each measure inside that table.
+// ============================================================
+
+
+// ── PAGE 1: KPI OVERVIEW ─────────────────────────────────────
+
+// --- Batch counts ---
+
+Total Batches =
+COUNTROWS( batches )
+
+Approved Batches =
+CALCULATE( COUNTROWS( batches ), batches[batch_status] = "Approved" )
+
+Rejected Batches =
+CALCULATE( COUNTROWS( batches ), batches[batch_status] = "Rejected" )
+
+Under Review Batches =
+CALCULATE( COUNTROWS( batches ), batches[batch_status] = "Under Review" )
+
+Approval Rate % =
+ROUND( DIVIDE( [Approved Batches], [Total Batches], 0 ) * 100, 1 )
+
+Rejection Rate % =
+ROUND( DIVIDE( [Rejected Batches], [Total Batches], 0 ) * 100, 2 )
+
+// --- Yield ---
+
+Avg Yield % =
+ROUND( AVERAGE( batches[yield_pct] ), 2 )
+
+Min Yield % =
+ROUND( MIN( batches[yield_pct] ), 2 )
+
+Max Yield % =
+ROUND( MAX( batches[yield_pct] ), 2 )
+
+// --- Quality tests ---
+
+Total Tests =
+COUNTROWS( quality_tests )
+
+OOS Tests =
+CALCULATE( COUNTROWS( quality_tests ), quality_tests[result_status] = "OOS" )
+
+Pass Tests =
+CALCULATE( COUNTROWS( quality_tests ), quality_tests[result_status] = "Pass" )
+
+OOS Rate % =
+ROUND( DIVIDE( [OOS Tests], [Total Tests], 0 ) * 100, 1 )
+
+// --- Deviations ---
+
+Total Deviations =
+COUNTROWS( deviations )
+
+Critical Deviations =
+CALCULATE( COUNTROWS( deviations ), deviations[severity] = "Critical" )
+
+Major Deviations =
+CALCULATE( COUNTROWS( deviations ), deviations[severity] = "Major" )
+
+Minor Deviations =
+CALCULATE( COUNTROWS( deviations ), deviations[severity] = "Minor" )
+
+// --- CAPA ---
+
+Open CAPAs =
+CALCULATE( COUNTROWS( deviations ), deviations[capa_status] = "Open" )
+
+In Progress CAPAs =
+CALCULATE( COUNTROWS( deviations ), deviations[capa_status] = "In Progress" )
+
+Closed CAPAs =
+CALCULATE( COUNTROWS( deviations ), deviations[capa_status] = "Closed" )
+
+Pending CAPAs =
+CALCULATE(
+    COUNTROWS( deviations ),
+    deviations[capa_status] IN { "Open", "In Progress" }
+)
+
+Critical Open CAPAs =
+CALCULATE(
+    [Open CAPAs],
+    deviations[severity] = "Critical"
+)
+
+CAPA Closure Rate % =
+ROUND( DIVIDE( [Closed CAPAs], [Total Deviations], 0 ) * 100, 1 )
+
+
+// ── PAGE 2: TREND ANALYSIS ───────────────────────────────────
+
+// Monthly batch count — use with a date hierarchy on the X axis
+Batches This Month =
+CALCULATE(
+    [Total Batches],
+    DATESMTD( batches[manufacturing_date] )
+)
+
+// Rolling 3-month average yield — smooth out noise
+Avg Yield 3M Rolling =
+AVERAGEX(
+    DATESINPERIOD(
+        batches[manufacturing_date],
+        LASTDATE( batches[manufacturing_date] ),
+        -3, MONTH
+    ),
+    CALCULATE( AVERAGE( batches[yield_pct] ) )
+)
+
+// Month-over-month change in OOS count
+OOS MoM Change =
+VAR current_month =
+    CALCULATE( [OOS Tests], DATESMTD( quality_tests[test_date] ) )
+VAR prior_month =
+    CALCULATE(
+        [OOS Tests],
+        DATEADD( DATESMTD( quality_tests[test_date] ), -1, MONTH )
+    )
+RETURN
+    current_month - prior_month
+
+// Cumulative batches produced (for running total line chart)
+Cumulative Batches =
+CALCULATE(
+    [Total Batches],
+    FILTER(
+        ALL( batches[manufacturing_date] ),
+        batches[manufacturing_date] <= MAX( batches[manufacturing_date] )
+    )
+)
+
+// Approval rate formatted as a % label for cards/tooltips
+Approval Rate Label =
+FORMAT( [Approval Rate %], "0.0" ) & "%"
+
+
+// ── PAGE 3: DEVIATION & CAPA DEEP-DIVE ───────────────────────
+
+// Average days to close a CAPA (only for closed records)
+Avg Days to Close CAPA =
+ROUND(
+    AVERAGEX(
+        FILTER( deviations, deviations[capa_status] = "Closed" ),
+        DATEDIFF(
+            deviations[deviation_date],
+            deviations[closure_date],
+            DAY
+        )
+    ),
+    1
+)
+
+// Same, broken out by severity — use in a matrix or bar chart
+Avg Days to Close Critical =
+CALCULATE(
+    [Avg Days to Close CAPA],
+    deviations[severity] = "Critical"
+)
+
+Avg Days to Close Major =
+CALCULATE(
+    [Avg Days to Close CAPA],
+    deviations[severity] = "Major"
+)
+
+Avg Days to Close Minor =
+CALCULATE(
+    [Avg Days to Close CAPA],
+    deviations[severity] = "Minor"
+)
+
+// % of deviations that are Critical (for donut chart label)
+Critical Deviation % =
+ROUND( DIVIDE( [Critical Deviations], [Total Deviations], 0 ) * 100, 1 )
+
+// Deviation rate per 100 batches (normalises for volume changes)
+Deviations per 100 Batches =
+ROUND(
+    DIVIDE( [Total Deviations], [Total Batches], 0 ) * 100,
+    1
+)
+
+// Flag: any open Critical CAPA exists (drives conditional formatting)
+Has Open Critical CAPA =
+IF( [Critical Open CAPAs] > 0, "YES", "NO" )
+
+// Overdue CAPAs — Critical open > 45 days, Major > 30 days, Minor > 20 days
+Overdue CAPAs =
+COUNTROWS(
+    FILTER(
+        deviations,
+        deviations[capa_status] IN { "Open", "In Progress" }
+        && (
+            ( deviations[severity] = "Critical"
+              && DATEDIFF( deviations[deviation_date], TODAY(), DAY ) > 45 )
+            ||
+            ( deviations[severity] = "Major"
+              && DATEDIFF( deviations[deviation_date], TODAY(), DAY ) > 30 )
+            ||
+            ( deviations[severity] = "Minor"
+              && DATEDIFF( deviations[deviation_date], TODAY(), DAY ) > 20 )
+        )
+    )
+)

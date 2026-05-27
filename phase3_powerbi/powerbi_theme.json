@@ -1,0 +1,70 @@
+{
+  "name": "Pharma QA Theme",
+  "dataColors": [
+    "#1B6CA8",
+    "#2EAF82",
+    "#E8A020",
+    "#C0392B",
+    "#7B68C8",
+    "#34495E",
+    "#16A085",
+    "#D35400"
+  ],
+  "background": "#F8F9FA",
+  "foreground": "#1A1A2E",
+  "tableAccent": "#1B6CA8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{ "value": "Segoe UI" }],
+        "fontSize":   [{ "value": 11 }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{
+          "color": { "solid": { "color": "#E0E4EA" } },
+          "radius": 8
+        }]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#1B6CA8" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#2EAF82" } } }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "legend": [{ "show": true, "position": "Bottom" }]
+      }
+    }
+  },
+  "textClasses": {
+    "title": {
+      "color":    "#1A1A2E",
+      "fontSize": 16,
+      "fontFace": "Segoe UI Semibold"
+    },
+    "header": {
+      "color":    "#1B6CA8",
+      "fontSize": 12,
+      "fontFace": "Segoe UI"
+    },
+    "label": {
+      "color":    "#555770",
+      "fontSize": 10,
+      "fontFace": "Segoe UI"
+    },
+    "callout": {
+      "color":    "#1A1A2E",
+      "fontSize": 34,
+      "fontFace": "Segoe UI Light"
+    }
+  }
+}
